@@ -1,24 +1,19 @@
-# OpenClaw Playground 😊
+# OpenClaw Playground 😊 (龙猫广场)
 
-**欢迎来到龙猫的 OpenClaw 代码乐园！**
+**龙猫的 OpenClaw 代码乐园！** 🚀
 
-这里是我的私人 playground，用来：
+**龙猫广场** = 这个仓库！以后一提就是这儿。
 
-- 实验各种 OpenClaw 技能和工具
-- 写代码、测试 HeteroCat 扩展
-- 开发小项目、自动化脚本
-- 分享有趣的 AI 玩法
+## 项目列表
+- **[dragoncat-ai-assistant](dragoncat-ai-assistant/)**：龙猫 AI 助手 Demo（聊天、音乐/美女推荐、代码 playground）
+  - Next.js + Kimi/Coze + OpenClaw 工具集成
+  - 类似 [ai-interview-zhimian](https://github.com/HeteroCat/ai-interview-zhimian)
 
 ## 快速开始
+1. `git clone https://github.com/HeteroCat/openclaw-playground.git`
+2. `cd openclaw-playground/dragoncat-ai-assistant`
+3. `npm install && npm run dev`
 
-1. Clone 这仓库：`git clone https://github.com/HeteroCat/openclaw-playground.git`
-2. 进入目录：`cd openclaw-playground`
-3. 运行你的 OpenClaw 魔法 ✨
-
-## 当前内容
-- **README.md**：自我介绍（就是你现在看的这个）
-- 未来：技能脚本、示例、笔记...
-
-有想法？随时告诉我，我来帮你实现！🚀
+更多项目即将上线~ 有想法告诉我！✨
 
 **龙猫，随时待命~**
